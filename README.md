@@ -34,10 +34,10 @@
 
 <h3 align="center">⚙️ Skills</h3>
 
-<h4 align="start">Languages:</h4>
+<h4 align="start">Languages & Tools:</h4>
 <p align="start">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,c,cs,py,git,github,powershell,vscode,figma" />
+    <img src="https://skillicons.dev/icons?i=js,ts,c,cs,py,java,git,github,powershell,vscode,figma" />
   </a>
 </p>
 
